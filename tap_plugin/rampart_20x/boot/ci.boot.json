@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "description": "rampart_20x CI record (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in. Installs rampart_20x alone (it declares no dependencies); the consumer flips self to editable so the checkout under test runs, not the pinned revision. Population is empty: v0 ships no GRIFT. Deliberately excluded: every other plugin, all credentials, anything that reaches the network.",
+  "identity": {
+    "grid_id": "environment",
+    "secret_key": "environment",
+    "note": "Development and CI: TAP_GRID_ID and SECRET_KEY come from the environment, and no initializer runs (tap#1731)."
+  },
+  "description": "rampart_20x CI record (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in. Installs rampart_20x alone (it declares no dependencies); the consumer flips self to editable so the checkout under test runs, not the pinned release (release-please moves the self `rev` on each release). Population is empty: v0 ships no GRIFT. Deliberately excluded: every other plugin, all credentials, anything that reaches the network.",
   "install": {
     "plugins": [
       {
@@ -9,9 +14,9 @@
         "source": {
           "type": "git",
           "url": "https://github.com/unified-systems-com/rampart-20x-tap",
-          "rev": "v0.1.0"
+          "rev": "v0.2.0"
         },
-        "note": "Self, pinned at the bootstrap commit until the first tagged release; the consumer (plugin-ci, or `spawn --dev-plugins rampart_20x`) substitutes the checkout under test via tap.dev_workspace (req-boot-bootstrap-ci-record-4)."
+        "note": "Self, pinned at the current release tag (release-please moves it on each release); the consumer (plugin-ci, or `spawn --dev-plugins rampart_20x`) substitutes the checkout under test via tap.dev_workspace (req-boot-bootstrap-ci-record-4)."
       }
     ]
   },
