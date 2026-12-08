@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.2.0" # x-release-please-version
+plugin_version = "0.2.1" # x-release-please-version
 # Floor is 0.7.1, the fleet floor (tap#1760), which carries the boot-record identity block
 # (tap#1759). No migrations and no GRIFT here, but every plugin releases against the fleet
 # floor and its compatibility gate.
