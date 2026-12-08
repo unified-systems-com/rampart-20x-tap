@@ -25,7 +25,7 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    # Pinned to the tap v0.6.0 commit (the same one the release-sbom and nightly callers use).
-    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@4c715006f3a71a2442d68705e689978eed1760d7 # v0.6.0
+    # Pinned to the tap v0.7.1 commit (the same one the release-sbom and nightly callers use).
+    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@9556e3670b1bc90351bae0b89fd4bb5f6fc2e831 # v0.7.1
     with:
       plugin_slug: rampart_20x
