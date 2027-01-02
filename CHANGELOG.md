@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/unified-systems-com/rampart-20x-tap/compare/v0.3.0...v0.3.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* require tap 0.10.0 ([dacbd8d](https://github.com/unified-systems-com/rampart-20x-tap/commit/dacbd8dc9de28fccd2db0a3abd5de75b3ef13cbf))
+* require tap 0.10.0 ([874ff95](https://github.com/unified-systems-com/rampart-20x-tap/commit/874ff950014fa74fdaabc3245dcc331d46c11752))
+
 ## [0.3.0](https://github.com/unified-systems-com/rampart-20x-tap/compare/v0.2.1...v0.3.0) (2026-12-31)
 
 
