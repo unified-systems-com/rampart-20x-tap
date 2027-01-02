@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.3.0" # x-release-please-version
+plugin_version = "0.3.1" # x-release-please-version
 # Floor is tap 0.10.0, the fleet floor (tap#1760). No migrations and no GRIFT
 # here, but every plugin releases against the fleet floor and its compatibility gate.
 requires_tap = ">=0.10.0"  # tap 0.10 is a breaking release: it boots fresh grids only, and it requires install.offline in boot records and at_most_one_live_per_source on edge types (unified-systems-com/tap#1760)
@@ -16,4 +16,4 @@ status = "compatible"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure (empty) + self, offline, credential-free. The consumer flips self to editable."
-sha256 = "db86c4cba00d6bec1b21bf683f61f5adee6398464949e00198a8d0a039461274"
+sha256 = "140b905c98d1a6e3f72aaf1b18ec530b3971f34deaf29eb631857bcaee26ee12"
